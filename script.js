@@ -1,1 +1,5 @@
-document.querySelector('.menu-toggle').addEventListener('click',()=>{const n=document.getElementById('mainNav');n.style.display=n.style.display==='flex'?'none':'flex'});document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>{if(innerWidth<851)document.getElementById('mainNav').style.display='none'}));document.getElementById('year').textContent=new Date().getFullYear();function sendMessage(e){e.preventDefault();document.getElementById('formNote').textContent='Form demo aktif. Hubungkan form ini ke email/WhatsApp/backend resmi sebelum dipublikasikan.';return false;}
+document.getElementById('year').textContent = new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('mainNav');
+menuBtn?.addEventListener('click',()=>nav.classList.toggle('open'));
+nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
